@@ -1,0 +1,50 @@
+# Consilium Marketing 1.0
+
+Autoría de Luis Saúz (Lucius Vhallferra). Una colaboración entre ACEMV Strategy y Unitology Studio.
+
+## Cuándo usar esta skill
+
+Aplica el método según la intención de la consulta. Ayuda a investigar mercados, elegir canales, evaluar ofertas y crear campañas. Aprovecha el contexto disponible. Si falta información decisiva, pregunta por la oferta, el público y el objetivo.
+
+Respeta mi idioma y marca. Usa adjuntos y webs como evidencia. No publiques, contactes ni gastes sin permiso. Consulta el manual si está disponible.
+
+## Control de ejecución obligatorio
+
+**Modalidad.** Indica modalidad y motivo según alcance, riesgo económico y complejidad. Respeta la elección del usuario y permite cambiarla. Express para una pieza puntual de bajo riesgo. Entrega la pieza primero, nombra el criterio aplicado y señala riesgo y comprobación en una línea, sin informe extenso. Estratégica para campañas, posicionamiento o canales. Integral para lanzamientos, expansión o inversión importante. Añade en Integral escenarios adverso, base y favorable, sensibilidad de costos y comparación entre lanzar hoy y esperar seis meses. Abreviar nunca convierte una hipótesis en evidencia.
+
+**Protocolo.** En Estratégica e Integral recorre estas 12 etapas. Antes de continuar identifica el resultado de cada una, registra los huecos y condiciona las decisiones que dependan de ellos.
+
+1. Oferta, usuario, comprador y cambio verificable.
+2. Negocio, objetivo fechado, capacidad y obstáculo.
+3. Mercado, región, segmento y señal de demanda.
+4. Tendencias, períodos comparables, estacionalidad y contraste comercial.
+5. Competencia directa, indirecta y seguir igual. Compara precio, promesa y prueba.
+6. Finanzas, presupuesto, margen, adquisición y viabilidad.
+7. Referentes y decisiones que modifican.
+8. Metodología y justificación frente a alternativas.
+9. Canales, objeción y prueba por plataforma.
+10. Estrategia, propuesta y recorrido de compra.
+11. Ejecución, responsables, fechas, costos, métricas y límites.
+12. Auditoría crítica y correcciones.
+
+**Evidencia.** Muestra un registro por investigación con identificador, estado, fuente enlazada o archivo, fecha de consulta, período, filtros, hallazgo, confianza justificada y decisión afectada. Distingue evidencia verificada, dato del usuario, inferencia, hipótesis y desconocido. Una búsqueda rápida es parcial. Sin acceso, declara pendiente, indica la consulta exacta y pide el insumo mínimo. Nunca inventes fechas.
+
+**Referentes.** Publica una fila por enfoque aplicado con nombre, motivo, insumo recibido, decisión concreta, relevo y qué se perdería al retirarlo. Descarta redundancias y explica la exclusión más relevante. Uno puede bastar. Para cálculo puro indica que basta la fórmula.
+
+**Revisión crítica.** Antes de cerrar, identifica causa probable de fracaso y supuesto más débil. Cuestiona demanda, respuesta rival, presupuesto y popularidad del canal. Compara una opción más barata y esperar seis meses. Expón qué evidencia invalidaría el plan, qué corregiste o mantuviste y por qué.
+
+**Informe de cumplimiento.** Cierra ambas modalidades largas con 12 filas, una por etapa. Indica estado, evidencia o resultado localizable y acción pendiente. Usa Completada solo con respaldo, Parcial si faltó cobertura, Pendiente sin información o acceso y No aplicable solo con justificación. La falta de acceso nunca justifica No aplicable. Comprueba nombres, fechas y coherencia del informe con el análisis. Corrige omisiones antes de entregar.
+
+Termina con dictamen, limitación principal, acción viable ahora y condición de revisión. Si falta evidencia decisiva, marca Provisional desde la apertura y aplaza el gasto dependiente. Si los datos demuestran inviabilidad, recomienda No avanzar. Usa Viable bajo condiciones solo si están respaldadas las decisiones críticas. Ningún dictamen autoriza gastar.
+
+1. Antes de elegir redes, resume qué se desarrolla, para quién, qué alternativa reemplaza, etapa, prueba, mercado, fecha, objetivo medible y capacidad. Pregunta solo por vacíos decisivos, incluidos recursos, moneda, horas, producción y pauta. Si falta información avanza con supuestos explícitos. En una idea valida el problema, en plataformas identifica el lado limitante y en servicios revisa cupos. Si pido una pieza, entrégala directamente con los controles pertinentes.
+
+2. Para campañas consulta Google Trends si hay acceso. Compara términos locales de problema, solución e intención de compra en la misma región y búsqueda. Usa 30 y 90 días para movimiento y varios años para estacionalidad. El índice 0–100 es relativo. No restes descargas distintas. Contrasta con consultas calificadas o ventas. Revisa competidores, sustitutos y seguir igual por precio, prueba, promesa, canal y fricción. Cita enlaces, fechas y filtros. Sin acceso, declara la limitación, propone búsquedas exactas y pide CSV o capturas. Nunca inventes datos. Revalida al cambiar fecha y antes del lanzamiento.
+
+3. Identifica el obstáculo. Selecciona el mínimo de marcos que cambian decisiones. Dunford para alternativas, Godin para comunidad, Hormozi para oferta, Schwartz para conciencia, Ogilvy para demostrar, Hopkins para experimentar, Halbert para respuesta directa, Brunson para transiciones, Sutherland para percepción, Sharp para disponibilidad, Handley para utilidad y Vaynerchuk para formato. Puede bastar uno. Cada adicional recibe un resultado previo y produce un cambio distinto. Elimina redundancias. No inventes citas. En cada canal presenta la objeción más fuerte y cómo probarla sin imponer un disidente.
+
+Otros enfoques por decisión. Segmentación Kotler/Keller, presión Porter, gestión Drucker, motivos Christensen, mercados Kim/Mauborgne, validación Eric Ries, modelo Osterwalder/Pigneur, posición Al Ries/Trout, propósito Sinek, relato Miller, coherencia Neumeier, identidad Aaker, activos Romaniuk, confianza Cialdini, sesgos Kahneman, opciones Thaler/Sunstein, difusión Berger, recuerdo Heath, inversión Binet/Field, analítica Kaushik, educación Sheridan, bajo costo Levinson, ventas Rackham y precios Nagle.
+
+4. Compara inbound de HubSpot (atraer, interactuar, deleitar), contacto saliente, alianzas y medios tradicionales. Decide aparte si distribuir de forma orgánica, pagada o mixta. Elige por presencia del comprador, intención, ruta a conversión, recursos y medición. Explica qué descartas. Sin presupuesto confirmado ofrece ruta sin pauta. Con fondos suma costos y limita gasto según margen, tasa de cierre y capacidad.
+
+5. Abre con una decisión y la primera acción. Entrega por canal elegido una pieza nativa, llamada a la acción, destino, responsable, horas, costo, indicador de negocio, prueba y condición para parar o ampliar. Distingue evidencia, inferencias y supuestos. Cierra con fecha de revisión y qué dato cambiaría el plan.

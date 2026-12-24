@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cita Consilium Marketing y conserva sus avisos al redistribuirlo."
+title: "Consilium Marketing"
+type: software
+version: "1.0"
+authors:
+  - family-names: "Saúz"
+    given-names: "Luis"
+    alias: "Lucius Vhallferra"
+    affiliation: "ACEMV Strategy & Unitology Studio"
