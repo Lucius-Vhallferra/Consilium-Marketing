@@ -1,0 +1,50 @@
+name: Publicar Consilium Marketing 1.0
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: refs/tags/v1.0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests
+      - uses: actions/upload-artifact@v4
+        with:
+          name: consilium-1.0
+          path: dist/*.zip
+          retention-days: 1
+          if-no-files-found: error
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: consilium-1.0
+      - name: Crear edición desde la etiqueta verificada
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release create v1.0 consilium-marketing.zip Consilium-Marketing-1.0-Kit.zip --verify-tag --title 'Consilium Marketing 1.0' --notes-file - <<'NOTES'
+          Consilium Marketing ayuda a evaluar mercados, comparar canales y decidir cuánto invertir. Describe tu caso con tus propias palabras.
+
+          ### Archivos
+          - **consilium-marketing.zip** — Skill instalable para plataformas compatibles.
+          - **Consilium-Marketing-1.0-Kit.zip** — Kit con la skill, el manual portátil, las guías y los ejemplos.
+
+          [Guía de instalación](https://github.com/Lucius-Vhallferra/consilium-marketing/blob/v1.0/docs/instalacion.md) · [Licencia comunitaria](https://github.com/Lucius-Vhallferra/consilium-marketing/blob/v1.0/LICENSE)
+
+          Uso no comercial gratuito bajo licencia. El uso comercial requiere un acuerdo de pago previo.
+
+          **Luis Saúz (Lucius Vhallferra)** · Una colaboración entre ACEMV Strategy y Unitology Studio.
+          NOTES
