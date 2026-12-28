@@ -1,8 +1,10 @@
-# Consilium Marketing 1.0
+# Consilium Marketing 2.0
 
 [Español](README.md) · By **Luis Saúz (Lucius Vhallferra)** in collaboration with **ACEMV Strategy & Unitology Studio**.
 
 A Spanish-language marketing skill for evaluating demand, comparing channels, testing offers and deciding when to pause spending. It selects relevant perspectives from 36 frameworks and uses HubSpot's inbound methodology where appropriate.
+
+Version 2.0 includes 48 modules, three simulated cases, 13 templates and an offline calculator. [Get the complete kit](https://github.com/Lucius-Vhallferra/Consilium-Marketing/releases/download/v2.0/Consilium-Marketing-2.0-Kit.zip) or [download the Spanish manual](Manual/Consilium-Manual-2.0.pdf).
 
 ## Quick start
 

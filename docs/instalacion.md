@@ -1,4 +1,4 @@
-# Instalar Consilium Marketing 1.0
+# Instalar Consilium Marketing 2.0
 
 1. Lee [LICENSE](../LICENSE). Para aprender puedes usar los casos ficticios incluidos.
 2. Elige una sola ruta. El ZIP del repositorio contiene documentación y pruebas. Para importar una skill usa el archivo **consilium-marketing.zip** de la publicación. Si no hay adjuntos, descomprime el repositorio y ejecuta `python tools/build.py` con Python 3.10 o posterior. Encontrarás el instalador en dist.

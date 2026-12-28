@@ -1,6 +1,6 @@
-# Auditoría de los 36 enfoques
+# Auditoría de 36 enfoques de base
 
-Consilium Marketing 1.0 · Luis Saúz (Lucius Vhallferra) · ACEMV Strategy & Unitology Studio
+Consilium Marketing 2.0 · Luis Saúz (Lucius Vhallferra) · ACEMV Strategy & Unitology Studio
 
 Evaluación de 36 enfoques de marketing según el problema que ayudan a resolver. Son herramientas de decisión. Las limitaciones y combinaciones son criterios editoriales de esta versión. No simules la presencia de los autores ni atribuyas a nadie una recomendación, cifra o cita sin verificar la fuente primaria.
 

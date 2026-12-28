@@ -5,3 +5,6 @@ dist/
 .DS_Store
 *.csv
 !examples/*.csv
+
+!Plantillas/*.csv
+!Pruebas/interes.csv

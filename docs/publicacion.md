@@ -1,9 +1,6 @@
-# Publicar la edición 1.0 en GitHub
+# Publicación de Consilium Marketing 2.0
 
-1. Confirma derechos, identidad, disponibilidad del nombre, revisión jurídica de LICENSE y canal de atención comercial. Revisa que solo haya ejemplos ficticios.
-2. Usa Python 3.10 o posterior desde la raíz. Ejecuta `python tools/build.py` y `python -m unittest discover -s tests`. Se generan el manual, el instalador y el paquete de usuario. Comprueba los cambios antes de incorporarlos.
-3. Crea un repositorio público llamado consilium-marketing sin plantilla de licencia ni README adicional. Sube el contenido de la raíz, incluidos .github y .gitignore. Evita incluir dist o los ZIP de entrega en el historial. Verifica que README.md esté en la raíz.
-4. Habilita Issues y los reportes privados de seguridad. Comprueba las dos plantillas y el canal privado para interesados. Comprueba que el flujo de pruebas termine correctamente.
-5. Crea una publicación con etiqueta v1.0. Adjunta dist/consilium-marketing.zip y dist/Consilium-Marketing-1.0-Kit.zip. Indica cuál es el instalador y enlaza LICENSE. Prueba la descarga como visitante y revisa la presentación de CITATION.cff.
-
-La licencia personalizada puede aparecer sin clasificación automática en GitHub. Mantén visible la distinción entre uso no comercial y uso sujeto a acuerdo de pago.
+1. Ejecuta `python tools/build.py` y `python -m unittest discover -s tests` desde la raíz con Python 3.10 o posterior. Verifica que los cambios en portable correspondan a las fuentes.
+2. Revisa la licencia, la autoría y los datos de los ejemplos. Comprueba el manual PDF y la calculadora sin conexión.
+3. Tras verificar la rama principal, crea la etiqueta v2.0 sobre el commit probado y una publicación del mismo nombre. Adjunta los dos ZIP de dist correspondientes a 2.0 y el PDF de Manual. El flujo histórico de publicación de la 1.0 solo corresponde a esa versión.
+4. Compara los adjuntos descargados con los paquetes locales. Conserva las etiquetas anteriores.

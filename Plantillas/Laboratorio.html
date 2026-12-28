@@ -1,0 +1,20 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Consilium · Laboratorio financiero</title>
+<style>body{max-width:800px;margin:auto;padding:30px 5vw;background:#fcf9ef;color:#184642;font:17px/1.45 system-ui}h1{font:42px Georgia;margin:15px 0}button,input{font:inherit;border-radius:6px;padding:9px;border:1px solid #91a69c;width:100%;box-sizing:border-box}button{background:#145851;color:white;cursor:pointer;width:auto}form,output{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin:25px 0}label{display:flex;flex-direction:column;justify-content:space-between;gap:6px}article{background:#e3eee8;padding:16px;border-radius:7px}strong{font-size:1.4em;display:block}small{color:#8f3e15}</style>
+<small>CONSILIUM MARKETING 2.0 · PRÁCTICA LOCAL</small>
+<h1>¿Cuánto deja la oferta?</h1>
+Usa la misma moneda y periodo. Elige un escenario simulado o sustituye las cifras. Los cambios se pierden al cerrar la página.
+<p><button onclick="fill(0)">Bolsa de 3 kg</button> <button onclick="fill(1)">SaaS mensual</button> <button onclick="fill(2)">Menú digital</button></p>
+<form onsubmit="return false"></form><output aria-live="polite"></output>
+<p>Resultado = unidades × (precio neto − costo variable) − fijos − adquisición. El equilibrio incluye esos dos últimos importes como gasto del periodo. Evita duplicar el trabajo entre partidas. El CAC usa solo altas atribuibles. El recupero supone una unidad de contribución por cliente y periodo recurrente. Para una venta única consulta el resultado.</p>
+<p>El SaaS supone 11 sedes activas y dos altas. Faltan gastos generales. El menú valora 24 horas de trabajo. La bolsa solo cuenta kilos vendidos. Ajusta merma y otros gastos antes de decidir.</p>
+<script>
+const names=['Precio neto','Costo variable unitario','Unidades vendidas','Fijos del periodo','Adquisición total','Clientes nuevos atribuibles']
+const form=document.querySelector('form'),out=document.querySelector('output')
+form.innerHTML=names.map((n,i)=>'<label>'+n+'<input required min="0" type="number" step="'+([2,5].includes(i)?1:'any')+'"></label>').join('')
+const els=[...form.elements]
+function fill(k){els.forEach((e,i)=>e.value=[[55,28,9,220,0,0],[15000,4500,11,0,30000,2],[79,9,15,3600,0,0]][k][i]);calc()}
+function calc(){if(!form.checkValidity()){out.textContent='Revisa los campos. Usa cantidades enteras y valores no negativos.';return}
+let [p,v,n,f,a,c]=els.map(e=>+e.value),m=p-v,vals=[m,n*m-f-a,m>0?Math.ceil((f+a)/m-1e-10):null,c?a/c:null,c&&m>0?a/c/m:null]
+out.innerHTML=['Contribución unitaria','Resultado del periodo','Equilibrio en unidades','CAC','Recupero en periodos'].map((t,i)=>'<article>'+t+'<strong>'+(vals[i]===null?'Sin base':vals[i].toLocaleString('es-MX',{maximumFractionDigits:2}))+'</strong></article>').join('')}
+form.oninput=calc;fill(0)
+</script></html>

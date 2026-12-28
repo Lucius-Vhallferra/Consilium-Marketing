@@ -18,19 +18,20 @@ def archive(target, entries):
 def build():
     DIST.mkdir(exist_ok=True)
     main = (SKILL / 'SKILL.md').read_text(encoding='utf-8').split('---',2)[2].strip()
-    refs = re.findall(r'\((references/[^)]+)\)',main)
-    main = re.sub(r'\[([^]]+)\]\(references/[^)]+\)', r'\1 (ver anexo)',main)
-    sections = [main] + [(SKILL / ref).read_text(encoding='utf-8') for ref in refs]
-    sections.append('Aplica el control de ejecución obligatorio antes de entregar. El lector de CSV está incluido en la skill instalable. Consulta LICENSE y NOTICE.md para el uso y la redistribución.')
+    refs = sorted((SKILL/'references').glob('*.md'))
+    main = re.sub(r'\[([^]]+)\]\(references/[^)]+\)', r'\1',main)
+    sections = [main] + ['# references/'+f.name+'\n\n'+f.read_text(encoding='utf-8') for f in refs]
+    sections.extend(f.read_text(encoding='utf-8') for f in LEGAL)
+    (ROOT/'portable/Inicio-rapido.txt').write_text(main+'\n',encoding='utf-8')
     manual = ROOT / 'portable/Consilium-Marketing.txt'
     manual.write_text('\n\n'.join(sections)+'\n',encoding='utf-8')
     install = DIST / 'consilium-marketing.zip'
     src = [(f, f.relative_to(ROOT).as_posix()) for f in sorted(SKILL.rglob('*')) if f.is_file() and f.suffix in {'.md','.py'}]
     archive(install, src + [(f, SKILL.name+'/'+f.name) for f in LEGAL])
-    docs = LEGAL + [ROOT/n for n in ['README.md','README.en.md','DISCLAIMER.md','CONTRIBUTING.md','SECURITY.md','CODE_OF_CONDUCT.md','CHANGELOG.md']]
-    for directory in ['docs','portable','examples']:
+    docs = LEGAL + [ROOT/n for n in ['Carta-del-fundador.md','Filosofia.md','README.md','README.en.md','DISCLAIMER.md','CONTRIBUTING.md','SECURITY.md','CODE_OF_CONDUCT.md','CHANGELOG.md']]
+    for directory in ['docs','portable','examples','Manual','Plantillas','Pruebas']:
         docs.extend(sorted((ROOT/directory).glob('*.*')))
-    archive(DIST/'Consilium-Marketing-1.0-Kit.zip',[(install,install.name)]+[(p,p.relative_to(ROOT).as_posix()) for p in docs]+src)
+    archive(DIST/'Consilium-Marketing-2.0-Kit.zip',[(install,install.name)]+[(p,p.relative_to(ROOT).as_posix()) for p in docs]+src)
 
 if __name__ == '__main__':
     build()

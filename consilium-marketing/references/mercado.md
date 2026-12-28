@@ -1,6 +1,6 @@
 # Investigación de mercado y vigencia
 
-Consilium Marketing 1.0 · Luis Saúz (Lucius Vhallferra) · ACEMV Strategy & Unitology Studio
+Consilium Marketing 2.0 · Luis Saúz (Lucius Vhallferra) · ACEMV Strategy & Unitology Studio
 
 ## De la búsqueda a la decisión
 
