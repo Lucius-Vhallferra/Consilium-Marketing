@@ -174,6 +174,10 @@ Estado del ejercicio al día cero. Completada solo acredita la tarea de diseño 
 | 11 Ejecución | Parcial | Confirmar calendario y dueño de soporte |
 | 12 Revisión | Completada | Revisar la prueba crítica si cambian los datos |
 
+### Revisión de diseño · M49 y M50
+
+M49 distingue una herramienta de relevo de turnos de una plataforma general de almacén. M50 rechaza el ahorro garantizado sin línea base. Revisar que anuncio, formulario y contrato describan el mismo alcance de piloto. La revisión visual de archivos finales queda pendiente.
+
 ### Dictamen provisional
 
 La hoja puede bastar o el ERP incluir la función. El ahorro aprovechable sigue sin prueba. Probar primero una columna de confirmación. Si resuelve el problema, abandonar el argumento de software. Hoy levantar la línea base.

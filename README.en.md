@@ -1,10 +1,10 @@
-# Consilium Marketing 2.0
+# Consilium Marketing 2.1
 
 [Español](README.md) · By **Luis Saúz (Lucius Vhallferra)** in collaboration with **ACEMV Strategy & Unitology Studio**.
 
 A Spanish-language marketing skill for evaluating demand, comparing channels, testing offers and deciding when to pause spending. It selects relevant perspectives from 36 frameworks and uses HubSpot's inbound methodology where appropriate.
 
-Version 2.0 includes 48 modules, three simulated cases, 13 templates and an offline calculator. [Get the complete kit](https://github.com/Lucius-Vhallferra/Consilium-Marketing/releases/download/v2.0/Consilium-Marketing-2.0-Kit.zip) or [download the Spanish manual](Manual/Consilium-Manual-2.0.pdf).
+Version 2.1 includes 50 modules in nine areas, 15 templates, an offline calculator and an [86-page Spanish manual](Manual/Consilium-Manual-2.1.pdf). Three fictional examples and a [fourth case](consilium-marketing/references/caso-D.md) illustrate commercial decisions and creative review. No measured campaign performance is claimed.
 
 ## Quick start
 
@@ -17,3 +17,7 @@ Express handles individual items. Estratégica adds a 12-step audit for campaign
 ## Licensing
 
 Public source under a custom noncommercial license. Free personal learning and noncommercial sharing with attribution and identical license terms. Commercial use, including your own business or client work, requires a separate paid agreement in advance. Resale or embedding requires specific written permission. Open a commercial licensing issue without confidential information. The [Spanish license](LICENSE) governs. See [notices](NOTICE.md), [contribution terms](CONTRIBUTING.md) and [security](SECURITY.md).
+
+## Creative review
+
+M49 records the product category, substantiated benefits and conditions. M50 checks a sample before batch production, then inspects each deliverable. Approval for testing does not authorize publishing or spending. M30 tracks observed outcomes separately. The community license remains at 1.0.

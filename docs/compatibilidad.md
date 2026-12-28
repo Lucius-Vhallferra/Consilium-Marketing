@@ -9,3 +9,7 @@
 | Muse, Meta AI y asistentes conversacionales | Texto de inicio rápido y manual si aceptan archivos |
 
 Son rutas orientativas. Las cuentas y los clientes varían. El anfitrión controla la carga automática de skills, la navegación, la memoria y Python. Las pruebas de empaquetado no certifican la ejecución en cada modelo.
+
+## Límites de la revisión visual
+
+Un asistente que solo lee texto puede revisar una transcripción, pero no confirmar recortes, contraste o jerarquía. Solicita capturas finales cuando el entorno pueda verlas. La navegación y el acceso a cada destino se comprueban por separado. No hay certificación de funcionamiento en todos los proveedores.

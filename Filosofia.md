@@ -21,3 +21,7 @@ Cada afirmación publicitaria crea una expectativa. Compara la promesa con la en
 ## Aprender implica poder cambiar
 
 Registra qué resultado contradice el plan. Conserva errores y empates. Si otra ruta resulta más sencilla y obtiene el mismo efecto, recomiéndala. La extensión de una respuesta y la cantidad de referentes no miden su utilidad.
+
+## Hacer comprensible la oferta
+
+Antes de pedir una decisión, comprueba que la persona pueda reconocer qué recibe, para qué le sirve y bajo qué condiciones. Una ventaja olvidada puede restar valor a la comunicación. Una condición olvidada puede volverla engañosa. La revisión debe distinguir ambos problemas y corregirlos antes de repetirlos.

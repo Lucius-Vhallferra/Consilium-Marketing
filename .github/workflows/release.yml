@@ -1,4 +1,4 @@
-name: Publicar Consilium Marketing 2.0
+name: Publicar Consilium Marketing 2.1
 on: workflow_dispatch
 permissions:
   contents: read
@@ -9,20 +9,20 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: refs/tags/v2.0
+          ref: refs/tags/v2.1
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s tests
-      - run: cp Manual/Consilium-Manual-2.0.pdf dist/
+      - run: cp Manual/Consilium-Manual-2.1.pdf dist/
       - uses: actions/upload-artifact@v4
         with:
-          name: consilium-2.0
+          name: consilium-2.1
           path: |
             dist/consilium-marketing.zip
-            dist/Consilium-Marketing-2.0-Kit.zip
-            dist/Consilium-Manual-2.0.pdf
+            dist/Consilium-Marketing-2.1-Kit.zip
+            dist/Consilium-Manual-2.1.pdf
           retention-days: 1
           if-no-files-found: error
   publish:
@@ -33,29 +33,29 @@ jobs:
     steps:
       - uses: actions/download-artifact@v4
         with:
-          name: consilium-2.0
+          name: consilium-2.1
       - name: Crear edición desde la etiqueta verificada
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
-          gh release create v2.0 consilium-marketing.zip Consilium-Marketing-2.0-Kit.zip Consilium-Manual-2.0.pdf --verify-tag --latest --title 'Consilium Marketing 2.0' --notes-file - <<'NOTES'
-          Consilium Marketing 2.0 convierte una idea de negocio, un documento o una meta profesional en un plan de marketing, ventas y atención al cliente. Describe tu proyecto con tus propias palabras.
+          gh release create v2.1 consilium-marketing.zip Consilium-Marketing-2.1-Kit.zip Consilium-Manual-2.1.pdf --verify-tag --latest --title 'Consilium Marketing 2.1' --notes-file - <<'NOTES'
+          Consilium Marketing 2.1 convierte una idea de negocio, un documento o una meta profesional en un plan de marketing, ventas y atención al cliente. Describe tu proyecto con tus propias palabras.
 
           ### Qué incluye
 
-          - 48 módulos en ocho áreas, desde la investigación de mercado hasta la marca personal y la gestión de crisis.
+          - 50 módulos en nueve áreas, desde la investigación de mercado hasta la marca personal y la gestión de crisis.
           - Perfiles de cliente, embudos por plataforma, guiones de venta y criterios para detener una campaña.
-          - Tres casos simulados de comercio local, software empresarial y creación de contenido.
-          - 13 plantillas editables y una calculadora financiera sin conexión.
+          - Tres simulaciones y la revisión de la campaña de Consilium Marketing.
+          - 15 plantillas editables y una calculadora financiera sin conexión.
 
           ### Elige tu descarga
 
-          - **Consilium-Marketing-2.0-Kit.zip** incluye la herramienta, el manual, la versión portátil, la carta del fundador, la filosofía y los recursos de trabajo.
+          - **Consilium-Marketing-2.1-Kit.zip** incluye la herramienta, el manual, la versión portátil, la carta del fundador, la filosofía y los recursos de trabajo.
           - **consilium-marketing.zip** es el instalador para plataformas que admiten skills.
-          - **Consilium-Manual-2.0.pdf** permite consultar las 70 páginas sin instalar la herramienta.
+          - **Consilium-Manual-2.1.pdf** permite consultar las 86 páginas sin instalar la herramienta.
 
-          [Instalación y actualización](https://github.com/Lucius-Vhallferra/Consilium-Marketing/blob/v2.0/docs/instalacion.md) · [Compatibilidad prevista](https://github.com/Lucius-Vhallferra/Consilium-Marketing/blob/v2.0/docs/compatibilidad.md) · [Licencia](https://github.com/Lucius-Vhallferra/Consilium-Marketing/blob/v2.0/LICENSE)
+          [Instalación y actualización](https://github.com/Lucius-Vhallferra/Consilium-Marketing/blob/v2.1/docs/instalacion.md) · [Compatibilidad prevista](https://github.com/Lucius-Vhallferra/Consilium-Marketing/blob/v2.1/docs/compatibilidad.md) · [Licencia](https://github.com/Lucius-Vhallferra/Consilium-Marketing/blob/v2.1/LICENSE)
 
           Uso no comercial gratuito bajo licencia. El uso comercial requiere un acuerdo escrito previo y de pago.
 

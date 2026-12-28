@@ -178,6 +178,10 @@ Estado del ejercicio al día cero. Completada solo acredita la tarea de diseño 
 | 11 Ejecución | Parcial | Asignar turnos y fechas a seis jornadas |
 | 12 Revisión | Completada | Revisar la prueba crítica si cambian los datos |
 
+### Revisión de diseño · M49 y M50
+
+M49 identifica fruta entera, cantidad, precio y punto de recogida. Con el vaso preparado, confirmar higiene y permisos. M50 devuelve un anuncio con reparto incluido si la oferta exige recogida. Validar precio y ubicación reales antes de replicar. La revisión visual de archivos finales queda pendiente.
+
 ### Dictamen provisional
 
 La parada puede ser insegura y la prisa supuesta puede no existir. Un comercio vecino puede igualar el precio. Probar solo bolsas mediante un aliado. Si no se cubren cuatro jornadas o falta permiso, detener la expansión. Hoy verificar acceso.

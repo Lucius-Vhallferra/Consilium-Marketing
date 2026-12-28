@@ -53,3 +53,11 @@ Nombre · Motivo · Insumo · Decisión · Relevo · Pérdida al retirar
 ## 13-Control
 
 Etapa · Estado · Evidencia o resultado · Pendiente · Responsable · Fecha
+
+## 14 · Identificacion
+
+ID de pieza · Oferta · Persona · Objetivo · Categoría · Lenguaje del público · Ventaja candidata · Beneficio · Prueba y fecha · Estado · Condiciones · Autorización · Prioridad · Mensaje literal · Ubicación · Omisión y razón · Acción · Destino · Prueba de comprensión
+
+## 15 · Auditoria
+
+ID de pieza · Canal · Revisión · Fase · Acceso real · Encargo · Enfoque · Visual · Texto · Conjunto · Destino · Puntos por criterio · Total · Veto · Hallazgo · Evidencia · Módulo · Corrección · Responsable · Reevaluación · Dictamen · Próximo paso

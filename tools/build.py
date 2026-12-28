@@ -31,7 +31,7 @@ def build():
     docs = LEGAL + [ROOT/n for n in ['Carta-del-fundador.md','Filosofia.md','README.md','README.en.md','DISCLAIMER.md','CONTRIBUTING.md','SECURITY.md','CODE_OF_CONDUCT.md','CHANGELOG.md']]
     for directory in ['docs','portable','examples','Manual','Plantillas','Pruebas']:
         docs.extend(sorted((ROOT/directory).glob('*.*')))
-    archive(DIST/'Consilium-Marketing-2.0-Kit.zip',[(install,install.name)]+[(p,p.relative_to(ROOT).as_posix()) for p in docs]+src)
+    archive(DIST/'Consilium-Marketing-2.1-Kit.zip',[(install,install.name)]+[(p,p.relative_to(ROOT).as_posix()) for p in docs]+src)
 
 if __name__ == '__main__':
     build()

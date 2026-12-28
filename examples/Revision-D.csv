@@ -1,0 +1,4 @@
+﻿Pieza,Condición,Módulo,Comprobación,Estado,Salida
+D-C01-A,Reconocer la categoría,M49,Solo marca y pregunta,Rechazada,Mostrar categoría
+D-C01-B,Reconocer la categoría,M18,Encabezado explícito,Corregido,Conservar
+D-C01-B,Mostrar gratuidad limitada,M49,Aparece solo en texto,Devuelta,Revisar el mensaje con la condición completa

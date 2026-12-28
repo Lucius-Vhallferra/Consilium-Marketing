@@ -13,3 +13,7 @@ El acuerdo deberá identificar a las partes, alcance, usuarios, duración, preci
 | Producto de pago incorpora la skill o la distribuye bajo otra marca | Comercial con permiso específico |
 
 En caso de duda consulta el [texto íntegro](../LICENSE) y solicita aclaración antes del uso.
+
+## Mensajes de acceso
+
+Si comunicas gratuidad, limita la afirmación al uso no comercial concedido en LICENSE. Usar un archivo para captar clientes ya tiene finalidad comercial. El número de edición del producto y el de la licencia son independientes.

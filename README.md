@@ -1,19 +1,19 @@
 # Consilium Marketing
 
-**Versión 2.0** · [English](README.en.md) · [Instalación](docs/instalacion.md) · [Licencia](LICENSE)
+**Versión 2.1** · [English](README.en.md) · [Instalación](docs/instalacion.md) · [Licencia](LICENSE)
 
 Consilium Marketing ayuda a decidir qué promocionar, a quién llegar y cuánto invertir. La skill identifica el obstáculo de compra, contrasta la evidencia disponible y propone una prueba con límites de gasto y criterios para detenerla.
 
 **Luis Saúz (Lucius Vhallferra)**  
 Una colaboración entre **ACEMV Strategy** y **Unitology Studio**.
 
-## Descargas de la versión 2.0
+## Manual y recursos de la edición 2.1
 
-**[Kit completo](https://github.com/Lucius-Vhallferra/Consilium-Marketing/releases/download/v2.0/Consilium-Marketing-2.0-Kit.zip)** · [Skill instalable](https://github.com/Lucius-Vhallferra/Consilium-Marketing/releases/download/v2.0/consilium-marketing.zip) · [Manual de 70 páginas](https://github.com/Lucius-Vhallferra/Consilium-Marketing/releases/download/v2.0/Consilium-Manual-2.0.pdf)
+[Manual de 86 páginas](Manual/Consilium-Manual-2.1.pdf) · [Control creativo](consilium-marketing/references/supervision.md) · [Caso D](consilium-marketing/references/caso-D.md)
 
-Los [48 módulos](consilium-marketing/SKILL.md) cubren investigación de mercado, perfiles de cliente, diseño de ofertas, embudos por plataforma, ventas, finanzas, reputación y marca personal. El kit incluye [13 plantillas y una calculadora local](Plantillas), la [carta del fundador](Carta-del-fundador.md) y la [filosofía del proyecto](Filosofia.md).
+Los [50 módulos](consilium-marketing/SKILL.md) cubren investigación de mercado, perfiles de cliente, diseño de ofertas, embudos por plataforma, ventas, finanzas, reputación y marca personal. El kit incluye [15 plantillas y una calculadora local](Plantillas), la [carta del fundador](Carta-del-fundador.md) y la [filosofía del proyecto](Filosofia.md).
 
-Explora tres casos simulados con decisiones, cifras y guiones de conversación. [Kilómetro Naranja](consilium-marketing/references/caso-A.md) parte de un puesto de fruta, [TurnoNexo](consilium-marketing/references/caso-B.md) vende software por suscripción y [Mesa de Ida](consilium-marketing/references/caso-C.md) desarrolla una marca personal sin audiencia previa. Las [pruebas por modelo](Pruebas/Validacion.md) permiten evaluar cada instalación.
+El cuarto caso documenta la campaña de Consilium y sus dos fallos de identificación. El resultado comercial sigue sin medirse. Explora también tres casos simulados con decisiones, cifras y guiones de conversación. [Kilómetro Naranja](consilium-marketing/references/caso-A.md) parte de un puesto de fruta, [TurnoNexo](consilium-marketing/references/caso-B.md) vende software por suscripción y [Mesa de Ida](consilium-marketing/references/caso-C.md) desarrolla una marca personal sin audiencia previa. Las [pruebas por modelo](Pruebas/Validacion.md) permiten evaluar cada instalación.
 
 ## Empieza aquí
 
@@ -45,3 +45,7 @@ El asistente selecciona la modalidad si no la indicas. El catálogo de 36 enfoqu
 El código y la documentación son públicos con una [licencia comunitaria no comercial](LICENSE). Puedes aprender, experimentar y compartir adaptaciones gratuitamente bajo sus condiciones. Promocionar tu negocio, prestar servicios a clientes o monetizar la herramienta requiere una **licencia comercial de pago previa**, incluso si todavía no has obtenido ingresos. [Solicitar autorización](docs/licencia-comercial.md).
 
 Consulta [autoría](AUTHORS.md), [avisos](NOTICE.md) y [límites de responsabilidad](DISCLAIMER.md).
+
+## Revisar una campaña
+
+Usa las plantillas [14](Plantillas/14-Identificacion.csv) y [15](Plantillas/15-Auditoria.csv) para identificar lo que debe entenderse y revisar cada soporte. Antes de producir el lote, comprueba una muestra. Al terminar, distingue el control de calidad de M50 de los resultados que medirá M30. Consulta la [guía de revisión](docs/control-de-calidad.md).

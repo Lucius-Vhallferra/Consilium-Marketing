@@ -7,3 +7,7 @@
 5. Comprueba margen, capacidad, evento y límite de pérdida. Revisa la estrategia frente a la alternativa más sólida y documenta la próxima decisión.
 
 La [instrucción operativa](../consilium-marketing/SKILL.md) determina el alcance de cada entrega.
+
+## Dos controles, una medición
+
+[Identificación](../consilium-marketing/references/M49.md) recibe evidencia de producto, lenguaje y autorización comercial. [Auditoría sénior](../consilium-marketing/references/M50.md) contrasta los resultados y exige corrección. [Aprendizaje](../consilium-marketing/references/M30.md) interpreta el desempeño posterior. No se agregan asesores si no modifican una decisión.

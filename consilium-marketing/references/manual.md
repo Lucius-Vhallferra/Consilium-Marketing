@@ -44,13 +44,17 @@ Cada afirmación publicitaria crea una expectativa. Compara la promesa con la en
 
 Registra qué resultado contradice el plan. Conserva errores y empates. Si otra ruta resulta más sencilla y obtiene el mismo efecto, recomiéndala. La extensión de una respuesta y la cantidad de referentes no miden su utilidad.
 
+### Hacer comprensible la oferta
+
+Antes de pedir una decisión, comprueba que la persona pueda reconocer qué recibe, para qué le sirve y bajo qué condiciones. Una ventaja olvidada puede restar valor a la comunicación. Una condición olvidada puede volverla engañosa. La revisión debe distinguir ambos problemas y corregirlos antes de repetirlos.
+
 ## Tu primera sesión
 
-Empieza con el problema tal como lo contarías en una conversación. La edición 2.0 reconoce la intención de la consulta.
+Empieza con el problema tal como lo contarías en una conversación. La edición 2.1 reconoce la intención de la consulta.
 
 ### Ruta de instalación
 
-En una aplicación compatible con skills, importa consilium-marketing.zip y habilítala. Si la plataforma trabaja con proyectos o archivos de conocimiento, adjunta Consilium-portatil.md e incorpora las instrucciones de Inicio-rapido.txt. Las opciones de navegación, archivos y ejecución dependen de la cuenta. No se necesita una frase especial.
+En una aplicación compatible con skills, importa consilium-marketing.zip y habilítala. Si la plataforma trabaja con proyectos o archivos de conocimiento, adjunta portable/Consilium-Marketing.txt e incorpora las instrucciones de portable/Inicio-rapido.txt. Las opciones de navegación, archivos y ejecución dependen de la cuenta. No se necesita una frase especial.
 
 ### Si solo tienes una idea
 
@@ -82,7 +86,7 @@ Una campaña, un problema de conversión o un conjunto de canales. Incluye segme
 
 ### Integral
 
-Una idea de negocio, lanzamiento, expansión o carrera profesional. Revisa la aplicabilidad de las ocho áreas y sus módulos. Explica las exclusiones por grupo. Entrega la arquitectura completa, las piezas prioritarias y el plan de 90 días. Incluye escenarios adverso, base y favorable, variación del costo principal, hacer ahora, esperar seis meses y no actuar. Si el usuario quiere otro alcance, respétalo y aclara qué queda pendiente.
+Una idea de negocio, lanzamiento, expansión o carrera profesional. Revisa la aplicabilidad de las nueve áreas y sus módulos. Explica las exclusiones por grupo. Entrega la arquitectura completa, las piezas prioritarias y el plan de 90 días. Incluye escenarios adverso, base y favorable, variación del costo principal, hacer ahora, esperar seis meses y no actuar. Si el usuario quiere otro alcance, respétalo y aclara qué queda pendiente.
 
 ### Rutas para entrar al sistema
 
@@ -91,6 +95,10 @@ Producto local → M01–M16, después distribución, atención y caja. SaaS emp
 ### Si la respuesta es extensa
 
 Da primero la decisión, el mapa completo y la acción para hoy. Usa anexos numerados. Identifica cualquier sección que no se haya podido completar. El usuario puede pedir «Amplía F02 para P01 y actualiza costos». Mantén las decisiones que no dependen del cambio.
+
+### Control de campaña
+
+M49 prepara la ficha y M50 revisa muestra y lote. Consulta supervision.md para puntuar y caso-D.md para ver una devolución. Estos controles se integran en las doce etapas. M30 mide la respuesta observada.
 
 ## Cómo leer la evidencia
 
@@ -102,7 +110,7 @@ E01 · Estado · tipo de evidencia · fuente y enlace o archivo y página · fec
 
 ### Cinco estados del conocimiento
 
-Dato del usuario, evidencia comprobada, inferencia, hipótesis o desconocido. Una ficha de precio acredita el precio anunciado al consultarla. No demuestra ventas ni disposición a pagar. Una búsqueda rápida es parcial. Las cifras de los tres casos maestros son sintéticas y se conservan fuera de los registros reales.
+Dato del usuario, evidencia comprobada, inferencia, hipótesis o desconocido. Una ficha de precio acredita el precio anunciado al consultarla. No demuestra ventas ni disposición a pagar. Una búsqueda rápida es parcial. Las cifras de A, B y C son simuladas. Las evidencias históricas del caso D se identifican por separado.
 
 ### Búsquedas y estacionalidad
 
@@ -138,7 +146,7 @@ Por cada canal activo construye un embudo individual, guion, objeción, cierre, 
 
 ### Controles de calidad
 
-Comprueba modalidad, recorrido de las etapas, evidencia, selección de referentes, revisión crítica y cierre de cumplimiento. Pregunta si una alternativa más barata resuelve lo mismo. Declara limitaciones y evita llenar páginas con controles ya demostrados en otra sección. Referencia el identificador concreto.
+Registra categoría, beneficio, condición, prueba y estado creativo por pieza. Comprueba modalidad, recorrido de las etapas, evidencia, selección de referentes, revisión crítica y cierre de cumplimiento. Pregunta si una alternativa más barata resuelve lo mismo. Declara limitaciones y evita llenar páginas con controles ya demostrados en otra sección. Referencia el identificador concreto.
 
 ## Ficha de embudo por plataforma
 

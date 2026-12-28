@@ -164,6 +164,10 @@ Estado del ejercicio al día cero. Completada solo acredita la tarea de diseño 
 | 11 Ejecución | Parcial | Fijar fecha y cupo antes de ofrecer O02 |
 | 12 Revisión | Completada | Revisar la prueba crítica si cambian los datos |
 
+### Revisión de diseño · M49 y M50
+
+M49 separa producción, difusión y licencia de uso. M50 devuelve una tarifa que omita plazo o derechos. Comprobar autoría, privacidad y transparencia del patrocinio antes de entregar el video. La revisión visual de archivos finales queda pendiente.
+
 ### Dictamen provisional
 
 Una receta guardada puede quedar sin cocinar. Un canal gratuito puede publicar el mismo menú. Antes de producir el PDF, mostrar una página. Si nadie la usa, revisar el obstáculo. Hoy observar la preparación de una comida.

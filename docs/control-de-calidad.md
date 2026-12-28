@@ -17,3 +17,7 @@ Ejemplo de control para las modalidades largas, con datos ficticios.
 | 5. Competencia | Parcial | Solo una ficha de precio | Contrastar servicios incluidos y sustitutos |
 
 En una entrega completa incluye las 12 filas. Reserva Completada para resultados verificables y No aplicable para exclusiones justificadas. Si una limitación cambia la decisión, abre con Provisional. Si el proyecto es inviable, recomienda No avanzar. Viable bajo condiciones exige respaldo de las decisiones críticas. El operador controla todo desembolso.
+
+## Supervisión de campañas
+
+La [rúbrica](../consilium-marketing/references/supervision.md) añade dos controles dentro de las etapas existentes. M49 reúne afirmaciones y condiciones. M50 contrasta muestra y lote con el encargo. El archivo [de ejemplo](../examples/Revision-D.csv) registra cómo una observación se resuelve y otra queda abierta. Si el soporte está ausente, se describe el límite sin simular una revisión visual. Ante un veto no se promedian resultados del lote.

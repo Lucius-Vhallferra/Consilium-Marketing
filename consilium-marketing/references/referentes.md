@@ -1,6 +1,6 @@
 # Auditoría de 36 enfoques de base
 
-Consilium Marketing 2.0 · Luis Saúz (Lucius Vhallferra) · ACEMV Strategy & Unitology Studio
+Consilium Marketing 2.1 · Luis Saúz (Lucius Vhallferra) · ACEMV Strategy & Unitology Studio
 
 Evaluación de 36 enfoques de marketing según el problema que ayudan a resolver. Son herramientas de decisión. Las limitaciones y combinaciones son criterios editoriales de esta versión. No simules la presencia de los autores ni atribuyas a nadie una recomendación, cifra o cita sin verificar la fuente primaria.
 
@@ -190,3 +190,7 @@ Estima el valor frente a la mejor alternativa, identifica diferencias cuantifica
 ## Regla de selección
 
 Empieza por la decisión que condiciona las demás. Si dos enfoques conducen al mismo cambio, conserva el que pueda verificarse mejor con los datos disponibles. Para añadir otro, especifica el resultado que recibe y qué decisión nueva permite tomar. Contrasta opciones incompatibles bajo la misma meta, recursos y plazo. Expón la objeción más sólida incluso si basta una sola perspectiva.
+
+## Apoyo a la revisión sénior
+
+Gary Klein · *Performing a Project Premortem* (Harvard Business Review, 2007). Imagina una campaña fallida, genera hipótesis y busca señales que las refuten. Relevo a M50 para asignar responsables. El ejercicio no acredita resultados. No sumes este recurso complementario a los 36 enfoques de base.

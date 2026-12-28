@@ -42,22 +42,36 @@ class Checks(unittest.TestCase):
 
     def test_edition(self):
         refs = SKILL / 'references'
-        self.assertEqual(len(list(refs.glob('M??.md'))), 48)
-        self.assertEqual(len(list((ROOT/'Plantillas').glob('*.csv'))), 13)
-        with ZipFile(DIST/'Consilium-Marketing-2.0-Kit.zip') as kit:
-            for f in ['Manual/Consilium-Manual-2.0.pdf','Filosofia.md','Carta-del-fundador.md','Plantillas/Laboratorio.html']:
+        self.assertEqual(len(list(refs.glob('M??.md'))), 50)
+        self.assertEqual(len(list((ROOT/'Plantillas').glob('*.csv'))), 15)
+        with ZipFile(DIST/'Consilium-Marketing-2.1-Kit.zip') as kit:
+            for f in ['Manual/Consilium-Manual-2.1.pdf','Filosofia.md','Carta-del-fundador.md','Plantillas/Laboratorio.html']:
                 self.assertEqual(kit.read(f), (ROOT/f).read_bytes())
         manual = (ROOT/'portable/Consilium-Marketing.txt').read_text(encoding='utf-8')
         for f in refs.glob('*.md'):
             self.assertIn(f.read_text(encoding='utf-8').strip(), manual)
-        for case in 'ABC':
+        for case in 'ABCD':
             s = (refs/f'caso-{case}.md').read_text(encoding='utf-8')
             self.assertEqual(len(re.findall(r'^\| \d\d ',s,re.M)),12)
 
     def test_packages(self):
-        for name,prefix in [('consilium-marketing.zip','consilium-marketing/'),('Consilium-Marketing-2.0-Kit.zip','')]:
+        for name,prefix in [('consilium-marketing.zip','consilium-marketing/'),('Consilium-Marketing-2.1-Kit.zip','')]:
             with ZipFile(DIST/name) as z:
                 self.assertIsNone(z.testzip())
                 for f in ['LICENSE','NOTICE.md','AUTHORS.md']:
                     self.assertEqual(z.read(prefix+f),(ROOT/f).read_bytes())
                 self.assertIn('consilium-marketing/SKILL.md',z.namelist())
+
+    def test_supervision(self):
+        refs = SKILL/'references'
+        self.assertEqual(sorted(f.stem for f in refs.glob('M??.md')), [f'M{i:02}' for i in range(1,51)])
+        rubric = (refs/'supervision.md').read_text(encoding='utf-8')
+        weights = re.findall(r'^\| [^|]+ \| (\d+) \|', rubric, re.M)
+        self.assertEqual(sum(map(int,weights)),100)
+        with ZipFile(DIST/'consilium-marketing.zip') as z:
+            for name in ('M49','M50','supervision','caso-D'):
+                self.assertEqual(z.read(f'consilium-marketing/references/{name}.md'),(refs/f'{name}.md').read_bytes())
+
+    def test_manual_pages(self):
+        pdf = (ROOT/'Manual/Consilium-Manual-2.1.pdf').read_bytes()
+        self.assertEqual(len(re.findall(rb'/Type\s*/Page\b',pdf)),86)

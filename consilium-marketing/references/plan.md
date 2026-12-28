@@ -1,6 +1,6 @@
 # Elección de estrategia, distribución y medición
 
-Consilium Marketing 2.0 · Luis Saúz (Lucius Vhallferra) · ACEMV Strategy & Unitology Studio
+Consilium Marketing 2.1 · Luis Saúz (Lucius Vhallferra) · ACEMV Strategy & Unitology Studio
 
 ## Tres preguntas independientes
 
