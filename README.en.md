@@ -2,6 +2,8 @@
 
 # From an idea to a sales plan
 
+[**Official website in Spanish**](https://lucius-vhallferra.github.io/Consilium-Marketing/) · [Try the simulator](https://lucius-vhallferra.github.io/Consilium-Marketing/#prueba)
+
 Spanish-language marketing skill for AI assistants. Use files with ChatGPT, Claude or Gemini where supported.
 
 [![Download the free kit](web/download.png)](https://raw.githubusercontent.com/Lucius-Vhallferra/Consilium-Marketing/main/descargas/Consilium-Marketing-2.1-Kit.zip)

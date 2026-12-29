@@ -2,6 +2,8 @@
 
 # De una idea a un plan de ventas
 
+[**Visitar el sitio oficial**](https://lucius-vhallferra.github.io/Consilium-Marketing/) · [Probar el simulador](https://lucius-vhallferra.github.io/Consilium-Marketing/#prueba)
+
 Skill de marketing en español. Usa archivos en ChatGPT, Claude o Gemini según las [funciones de tu cuenta](docs/compatibilidad.md).
 
 [![Descargar el kit gratis](web/descargar.png)](https://raw.githubusercontent.com/Lucius-Vhallferra/Consilium-Marketing/main/descargas/Consilium-Marketing-2.1-Kit.zip)
