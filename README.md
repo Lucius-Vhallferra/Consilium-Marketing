@@ -1,4 +1,25 @@
-# Consilium Marketing
+![Consilium Marketing · Skill de marketing para IA](web/portada.png)
+
+# De una idea a un plan de ventas
+
+Skill de marketing en español. Usa archivos en ChatGPT, Claude o Gemini según las [funciones de tu cuenta](docs/compatibilidad.md).
+
+[![Descargar el kit gratis](web/descargar.png)](https://raw.githubusercontent.com/Lucius-Vhallferra/Consilium-Marketing/main/descargas/Consilium-Marketing-2.1-Kit.zip)
+
+Gratis para uso personal no comercial. El uso comercial requiere un [acuerdo previo de pago](docs/licencia-comercial.md).
+
+[Manual en PDF](Manual/Consilium-Manual-2.1.pdf) · [Solo la skill](https://github.com/Lucius-Vhallferra/Consilium-Marketing/releases/download/v2.1/consilium-marketing.zip)
+
+## Empieza en tres pasos
+
+1. Descarga el kit y descomprime el ZIP.
+2. Adjunta el archivo `portable/Consilium-Marketing.txt` a tu asistente.
+3. Describe tu idea y tu presupuesto. Prueba con este ejemplo simulado.
+
+> Tengo 40 kg de naranjas y tres horas para venderlas. ¿Qué oferta probarías primero sin gastar en anuncios?
+
+[Ver la estrategia de Kilómetro Naranja](consilium-marketing/references/caso-A.md)
+
 
 **Versión 2.1** · [English](README.en.md) · [Instalación](docs/instalacion.md) · [Licencia](LICENSE)
 

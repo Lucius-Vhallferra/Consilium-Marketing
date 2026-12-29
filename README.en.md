@@ -1,4 +1,14 @@
-# Consilium Marketing 2.1
+![Consilium Marketing · Skill de marketing para IA](web/portada.png)
+
+# From an idea to a sales plan
+
+Spanish-language marketing skill for AI assistants. Use files with ChatGPT, Claude or Gemini where supported.
+
+[![Download the free kit](web/download.png)](https://raw.githubusercontent.com/Lucius-Vhallferra/Consilium-Marketing/main/descargas/Consilium-Marketing-2.1-Kit.zip)
+
+Free for personal, non-commercial use. Commercial use requires a [prior paid agreement](docs/licencia-comercial.md).
+
+[Manual in Spanish](Manual/Consilium-Manual-2.1.pdf) · [Skill ZIP](https://github.com/Lucius-Vhallferra/Consilium-Marketing/releases/download/v2.1/consilium-marketing.zip)
 
 [Español](README.md) · By **Luis Saúz (Lucius Vhallferra)** in collaboration with **ACEMV Strategy & Unitology Studio**.
 
